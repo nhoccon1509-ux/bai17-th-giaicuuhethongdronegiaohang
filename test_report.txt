@@ -1,0 +1,65 @@
+
+Đã thêm Drone D04
+Đã điều phối đơn hàng cho Drone D01
+(4) [{…}, {…}, {…}, {…}]
+0 =
+{id: 'D01', battery: 100, status: 'delivering'}
+1 =
+{id: 'D02', battery: 15, status: 'charging'}
+2 =
+{id: 'D03', battery: 80, status: 'delivering'}
+3 =
+{id: 'D04', battery: 90, status: 'available'}
+length =
+4
+[[Prototype]] =
+Array(0)
+[[Prototype]] =
+Object
+(20) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+0 =
+{id: 'D01', battery: 10, status: 'delivering'}
+1 =
+{id: 'D02', battery: 35, status: 'charging'}
+2 =
+{id: 'D03', battery: 76, status: 'charging'}
+3 =
+{id: 'D04', battery: 52, status: 'charging'}
+4 =
+{id: 'D05', battery: 1, status: 'delivering'}
+5 =
+{id: 'D06', battery: 16, status: 'available'}
+6 =
+{id: 'D07', battery: 5, status: 'available'}
+7 =
+{id: 'D08', battery: 47, status: 'available'}
+8 =
+{id: 'D09', battery: 13, status: 'available'}
+9 =
+{id: 'D10', battery: 94, status: 'delivering'}
+10 =
+{id: 'D11', battery: 49, status: 'delivering'}
+11 =
+{id: 'D12', battery: 0, status: 'delivering'}
+12 =
+{id: 'D13', battery: 9, status: 'delivering'}
+13 =
+{id: 'D14', battery: 84, status: 'charging'}
+14 =
+{id: 'D15', battery: 97, status: 'delivering'}
+15 =
+{id: 'D16', battery: 80, status: 'charging'}
+16 =
+{id: 'D17', battery: 14, status: 'delivering'}
+17 =
+{id: 'D18', battery: 34, status: 'charging'}
+18 =
+{id: 'D19', battery: 88, status: 'delivering'}
+19 =
+{id: 'D20', battery: 77, status: 'delivering'}
+length =
+20
+[[Prototype]] =
+Array(0)
+[[Prototype]] =
+Object
